@@ -42,7 +42,7 @@ repos:
 
   # ty - lint-like type checking
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v0.0.108
+    rev: v0.0.114
     hooks:
       - id: ty
 
